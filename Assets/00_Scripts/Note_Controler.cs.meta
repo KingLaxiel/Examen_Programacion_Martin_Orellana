@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 54114929a2eb5f44b928b0277aa2ab7a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - note1Icon: {fileID: 21300000, guid: cc7dc814361091f4297a5ab73e1dba14, type: 3}
+  - note2Icon: {instanceID: 0}
+  - note3Icon: {instanceID: 0}
+  - note4Icon: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
