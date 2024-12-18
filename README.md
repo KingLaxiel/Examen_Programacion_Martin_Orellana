@@ -1,8 +1,8 @@
-							🕹️ Examen Programación 
+						🕹️ Examen Programación 
 
 Este es mi examen para la materia de Programación. Este es un juego de exploración donde el jugador debe recolectar notas, evitar enemigos y resolver ciertos acertijos para ganar. El objetivo principal es sobrevivir, recolectar todas las notas y encontrar la salida.
 
-							🔧 Características Principales
+						🔧 Características Principales
 
 Inventario Dinámico: El jugador puede recoger notas que se añaden automáticamente al inventario.
 
@@ -18,7 +18,7 @@ Sistema de Victoria: Una vez que el jugador recoge todas las notas, puede accede
 
 Animaciones: La ventilación se abre y se cierra según la interacción del jugador.
 
-							🌐 Escenas del Juego
+						🌐 Escenas del Juego
 
 Menu Principal: Donde el jugador puede comenzar el juego o regresar al menú principal desde otras escenas.
 
@@ -28,7 +28,7 @@ Menu Restart: Se muestra cuando el jugador pierde o muere.
 
 You Win: La pantalla de victoria se muestra cuando el jugador completa con éxito todos los objetivos.
 
-							💻 Estructura de Archivos Importantes
+						💻 Estructura de Archivos Importantes
 
 1. GameManager
 
@@ -74,7 +74,7 @@ Permite al jugador abrir la ventilación si ha recolectado todas las notas.
 
 Este script hace que las luces de la escena se enciendan y apaguen aleatoriamente para crear una sensación de tensión y suspenso.
 
-							📊 Diagramas de Flujo de Lógica
+						📊 Diagramas de Flujo de Lógica
 
 1. Flujo de Recolección de Notas
 
@@ -102,7 +102,7 @@ La salud del jugador comienza a disminuir con el tiempo.
 
 Si la salud del jugador llega a 0, se muestra la pantalla de Game Over.
 
-							🚀 Cómo Jugar
+						🚀 Cómo Jugar
 
 Movimiento: Usa WASD para moverte por la escena.
 
